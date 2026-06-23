@@ -1,2 +1,7 @@
 numpy
 pytest
+scikit-learn
+matplotlib
+plotly 
+pandas 
+kaleido
